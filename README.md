@@ -50,21 +50,21 @@ I map, automate, and test web systems. I build small tools that make security te
 🕰️ I get my jam on during the daytime!
 
 🌞 Morning  	18     commits	█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░	3.61%
-🌆 Daytime  	332    commits	██████████████████████████████	66.67%
-🌃 Evening  	82     commits	███████░░░░░░░░░░░░░░░░░░░░░░░	16.47%
-🌙 Night    	66     commits	█████░░░░░░░░░░░░░░░░░░░░░░░░░	13.25%
+🌆 Daytime  	332    commits	██████████████████████████████	66.53%
+🌃 Evening  	83     commits	███████░░░░░░░░░░░░░░░░░░░░░░░	16.63%
+🌙 Night    	66     commits	█████░░░░░░░░░░░░░░░░░░░░░░░░░	13.23%
 ```
 
 ```
 📅 I'm most productive on Wednesdays!
 
-Monday      	74     commits	█████████████████████░░░░░░░░░	14.86%
-Tuesday     	58     commits	████████████████░░░░░░░░░░░░░░	11.65%
-Wednesday   	104    commits	██████████████████████████████	20.88%
-Thursday    	80     commits	███████████████████████░░░░░░░	16.06%
-Friday      	61     commits	█████████████████░░░░░░░░░░░░░	12.25%
-Saturday    	64     commits	██████████████████░░░░░░░░░░░░	12.85%
-Sunday      	57     commits	████████████████░░░░░░░░░░░░░░	11.45%
+Monday      	74     commits	█████████████████████░░░░░░░░░	14.83%
+Tuesday     	58     commits	████████████████░░░░░░░░░░░░░░	11.62%
+Wednesday   	104    commits	██████████████████████████████	20.84%
+Thursday    	80     commits	███████████████████████░░░░░░░	16.03%
+Friday      	61     commits	█████████████████░░░░░░░░░░░░░	12.22%
+Saturday    	65     commits	██████████████████░░░░░░░░░░░░	13.03%
+Sunday      	57     commits	████████████████░░░░░░░░░░░░░░	11.42%
 ```
 
 ```
